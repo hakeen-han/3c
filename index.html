@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="专业的3C电子产品商城 - 手机、电脑、数码配件一站式购物">
+    <meta name="keywords" content="3C,电子产品,手机,电脑,数码,配件">
+    <title>3C电子商城 - 专业数码产品购物平台</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <a href="index.html">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>3C电子商城</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="products.html">产品中心</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                    <li><a href="contact.html">联系我们</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="search-btn"><i class="fas fa-search"></i></a>
+                    <a href="#" class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="#" class="user-btn"><i class="fas fa-user"></i></a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 轮播横幅 -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="container">
+                    <div class="slide-content">
+                        <h1>最新智能手机</h1>
+                        <p>探索最新科技，体验极致性能</p>
+                        <a href="products.html" class="btn btn-primary">立即购买</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="container">
+                    <div class="slide-content">
+                        <h1>笔记本电脑</h1>
+                        <p>高性能处理器，轻薄便携设计</p>
+                        <a href="products.html" class="btn btn-primary">立即购买</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="container">
+                    <div class="slide-content">
+                        <h1>数码配件</h1>
+                        <p>丰富配件选择，提升使用体验</p>
+                        <a href="products.html" class="btn btn-primary">立即购买</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- 产品分类 -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">产品分类</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>智能手机</h3>
+                    <p>最新款手机，性能强劲</p>
+                    <a href="products.html?category=phone" class="category-link">查看详情 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>笔记本电脑</h3>
+                    <p>轻薄便携，办公首选</p>
+                    <a href="products.html?category=laptop" class="category-link">查看详情 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tablet-alt"></i>
+                    </div>
+                    <h3>平板电脑</h3>
+                    <p>大屏体验，娱乐办公</p>
+                    <a href="products.html?category=tablet" class="category-link">查看详情 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>音频设备</h3>
+                    <p>耳机音响，音质出众</p>
+                    <a href="products.html?category=audio" class="category-link">查看详情 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>摄影器材</h3>
+                    <p>相机镜头，专业拍摄</p>
+                    <a href="products.html?category=camera" class="category-link">查看详情 <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>数码配件</h3>
+                    <p>充电器线缆，保护壳</p>
+                    <a href="products.html?category=accessories" class="category-link">查看详情 <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门产品 -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">热门产品</h2>
+            <div class="product-grid" id="featuredProducts">
+                <!-- 产品将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色服务 -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>快速配送</h3>
+                    <p>全国包邮，24小时内发货</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>正品保证</h3>
+                    <p>官方授权，假一赔十</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-undo"></i>
+                    <h3>7天退换</h3>
+                    <p>支持7天无理由退换货</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>专业客服</h3>
+                    <p>24小时在线咨询服务</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <p>专业的3C电子产品商城，致力于为用户提供最优质的产品和服务。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-wechat"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>产品分类</h3>
+                    <ul>
+                        <li><a href="products.html?category=phone">智能手机</a></li>
+                        <li><a href="products.html?category=laptop">笔记本电脑</a></li>
+                        <li><a href="products.html?category=tablet">平板电脑</a></li>
+                        <li><a href="products.html?category=audio">音频设备</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 400-888-8888</li>
+                        <li><i class="fas fa-envelope"></i> service@3cshop.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 北京市朝阳区xxx路xxx号</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 3C电子商城. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
